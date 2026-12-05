@@ -1,0 +1,1 @@
+{"name":"My Wallet","short_name":"My Wallet","start_url":"./","scope":"./","display":"standalone","background_color":"#f1f5f3","theme_color":"#16483c","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
